@@ -1,0 +1,9 @@
+06-12-2026 06:16 - GET - /kuliah/gdgoc/meet3/api/halo.php - ::1
+06-12-2026 06:20 - GET - /kuliah/gdgoc/meet3/api/halo.php - ::1
+06-12-2026 06:28 - GET - /kuliah/gdgoc/meet3/api/halo.php - ::1
+06-12-2026 07:04 - GET - /kuliah/gdgoc/meet3/api/hapus.php - ::1
+06-12-2026 07:05 - GET - /kuliah/gdgoc/meet3/api/hapus.php - ::1
+06-12-2026 07:06 - GET - /kuliah/gdgoc/meet3/api/hapus.php - ::1
+06-12-2026 07:09 - DELETE - /kuliah/gdgoc/meet3/api/hapus.php - ::1
+06-12-2026 07:10 - DELETE - /kuliah/gdgoc/meet3/api/hapus.php?id=5 - ::1
+06-12-2026 07:13 - DELETE - /kuliah/gdgoc/meet3/api/hapus.php?id=3 - ::1
